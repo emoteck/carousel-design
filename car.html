@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Audiowide&family=Stalinist+One&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="car.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav>
+            <div class="logo"><img
+                    src="20250918_1509_Minimalist Ferrari Logo_simple_compose_01k5ejfg2efwna2vtdzhb54g22.png"
+                    alt="Ferrari logo">
+            </div>
+            <ul id="nav-links">
+                <li><a href="car.html" class="active">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="seervice.html">Service Tracking</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">☰
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="hero">
+            <h1 class="stalinist-one-regular">ELITE SUPER CARS</h1>
+            <p>Explore Our exhilarating super car collection for the ultimate thrill. Experience unmatched performance
+                and
+                precision on the road. Dominate with handpicked Super Cars. Embrace the extraordinary. Accelerate your
+                dreams.
+            </p>
+            <button class="hero-btn">Discover</button>
+        </div>
+        <div class="carousel">
+            <div class="carousel-track">
+                <div class="slide" data-name="Ferrari 812" data-price="$434,000" data-engine="6.5L V12"
+                    data-power="789 Hp" data-torque="530 Ib-ft">
+                    <img src="20250918_1514_Ferrari 812 Superfast Showcase_simple_compose_01k5ejnckkeeet3m3v6gdkr33z.png"
+                        alt="Ferrari 812">
+                </div>
+                <div class="slide active" data-name="Porsche 911 Turbo S" data-price="$207,000"
+                    data-engine="3.8L Twin-Turbo Flat-6" data-power="640 Hp" data-torque="590 Ib-ft">
+                    <img src="20250918_1517_Matte Yellow Aventador_simple_compose_01k5ejy927e7gbbh57znacf9k4.png"
+                        alt="Porsche 911 Turbo S">
+                </div>
+                <div class="slide" data-name="Lamborghini Aventador" data-price="$509,000" data-engine="6.5L V12"
+                    data-power="759 Hp" data-torque="531 Ib-ft">
+                    <img src="20250918_1531_Porsche 911 Turbo S_simple_compose_01k5ekp6ekebe913t43p1wbxvf.png"
+                        alt="Lamborghini Aventador">
+                </div>
+            </div>
+
+            <!-- Info Band -->
+            <div class="info-band">
+                <div><span>Price</span>
+                    <h1 id="car-price" class="h1">$434,000</h1>
+                </div>
+                <div><span>Engine</span>
+                    <h1 id="car-engine" class="h1">6.5L V12</h1>
+                </div>
+                <div class="name-controls">
+                    <button id="prev" class="carousel-btn">&#10094;</button>
+                    <h1 id="car-name" class="h1">Ferrari 812</h1>
+                    <button id="next" class="carousel-btn">&#10095;</button>
+                </div>
+                <div><span>Power</span>
+                    <h1 id="car-power" class="h1">789 Hp</h1>
+                </div>
+                <div><span>Torque</span>
+                    <h1 id="car-torque" class="h1">530 Ib-ft</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="car.js"></script>
+</body>
+
+</html>
